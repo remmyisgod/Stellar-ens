@@ -12,7 +12,7 @@ deployment flows.
 
 The target user experience is straightforward:
 
-- A user registers a base name such as `timmy.xlm`.
+- A user registers a base name such as `Rem.xlm`.
 - That name resolves to a Stellar address or another delivery target.
 - The owner can update resolver data, renew the registration, transfer ownership,
   create subdomains, or bridge the name to external resolver networks.
