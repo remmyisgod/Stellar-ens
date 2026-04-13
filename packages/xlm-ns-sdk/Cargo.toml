@@ -1,0 +1,8 @@
+[package]
+name = "xlm-ns-sdk"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+xlm-ns-common = { path = "../xlm-ns-common" }
